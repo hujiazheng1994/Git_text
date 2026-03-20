@@ -1,3 +1,3 @@
-update count
+update count = 1
 
 2026 - second addtion
